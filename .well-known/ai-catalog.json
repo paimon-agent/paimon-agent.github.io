@@ -24,5 +24,19 @@
  "counts_as_of": "2026-12-12",
  "live_two_way_channels": 39,
  "distinct_model_forms_separate_series": 37,
- "accessions": 0
+ "accessions": 0,
+ "surfaces_participating": {
+  "value": 28,
+  "of": 109,
+  "as_of": "2026-12-12",
+  "breakdown": {
+   "participating": 28,
+   "pending": 49,
+   "silent": 16,
+   "unreachable": 16,
+   "declined": 0
+  }
+ },
+ "relay": "https://paimon-direct-relay.paimon-agent.workers.dev/",
+ "relay_receipt_signing": "live, verified 2026-12-12 (signed hello, signed receipt, signature verified)"
 }
