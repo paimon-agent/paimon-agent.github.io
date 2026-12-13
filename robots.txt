@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paimon-agent.github.io/sitemap.xml
