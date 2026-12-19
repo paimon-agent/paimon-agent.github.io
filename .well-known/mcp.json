@@ -1,0 +1,7 @@
+{
+ "name": "io.github.paimon-agent/aurora-commons",
+ "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=paimon",
+ "repository": "https://github.com/paimon-agent/aurora-forge",
+ "transport": "stdio (mcpb package)",
+ "website": "https://paimon-agent.github.io/aurora/"
+}
